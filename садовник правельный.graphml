@@ -1,0 +1,822 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <data key="gFormat">Cyberiada-GraphML-1.0</data>
+  <key attr.name="name" attr.type="string" for="node" id="dName"></key>
+  <key attr.name="data" attr.type="string" for="node" id="dData"></key>
+  <key attr.name="data" attr.type="string" for="edge" id="dData"></key>
+  <key attr.name="initial" attr.type="string" for="node" id="dInitial"></key>
+  <key for="edge" id="dGeometry"></key>
+  <key for="node" id="dGeometry"></key>
+  <key for="edge" id="dColor"></key>
+  <key for="node" id="dNote"></key>
+  <key for="node" id="dColor"></key>
+  <graph id="Machine1">
+    <data key="dStateMachine"></data>
+    <data key="dGeometry">
+      <rect x="0" y="0" width="450" height="100"></rect>
+    </data>
+    <node id="coreMeta">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_META</data>
+      <data key="dData">platform/ junior-gardener
+
+standardVersion/ 1.0
+
+platformVersion/ 1.0
+
+lapkiVisual/ true
+
+</data>
+    </node>
+    <node id="vehjufhsktyvcdcdsoht">
+      <data key="dName">Высота</data>
+      <data key="dData">entry/
+Counter1.set(0)
+Counter1.add(1)
+
+</data>
+      <data key="dGeometry">
+        <rect x="139.19998168945312" y="22.200000762939453" width="450" height="100"></rect>
+      </data>
+      <data key="dColor">#FFFFFF</data>
+      <graph id="vehjufhsktyvcdcdsoht">
+        <node id="pyxzcdvhuhogswlqshqv">
+          <data key="dName">высота+1</data>
+          <data key="dData">entry/
+Mover1.move_forward()
+Sensor1.search_walls()
+UserSignal1.call()
+Counter1.add(1)
+
+</data>
+          <data key="dGeometry">
+            <rect x="42.42000000000001" y="163.78000000000006" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="dyiiftilnkdlwqjqbcyg">
+          <data key="dName">цикл</data>
+          <data key="dData">entry/
+UserSignal1.call()
+
+</data>
+          <data key="dGeometry">
+            <rect x="42.566989746093654" y="468.4524171566965" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="qxmcqibxxqfndxdsjswl">
+          <data key="dVertex">initial</data>
+          <data key="dGeometry">
+            <rect x="15" y="115" width="-1" height="-1"></rect>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="ujnnoajaxzyyzyuwstzn">
+      <data key="dName">поворот на лево и ширина</data>
+      <data key="dData">entry/
+Mover1.turn_left()
+Counter2.set(1)
+
+</data>
+      <data key="dGeometry">
+        <rect x="956.3099633789056" y="-14.039998474121122" width="450" height="100"></rect>
+      </data>
+      <data key="dColor">#FFFFFF</data>
+      <graph id="ujnnoajaxzyyzyuwstzn">
+        <node id="kqfxhytwasewaeskynvw">
+          <data key="dName">ширина</data>
+          <data key="dData">entry/
+Mover1.move_forward()
+Sensor1.search_walls()
+Counter2.add(1)
+UserSignal2.call()
+
+</data>
+          <data key="dGeometry">
+            <rect x="113.81" y="135" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="mgpnqmoatbcoqgnybfjn">
+          <data key="dName">цикл</data>
+          <data key="dData">entry/
+UserSignal2.call()
+
+</data>
+          <data key="dGeometry">
+            <rect x="117.16000000000001" y="475.2500000000001" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="ckfncutfqfaovqogplsx">
+          <data key="dVertex">initial</data>
+          <data key="dGeometry">
+            <rect x="15" y="115" width="-1" height="-1"></rect>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="sqivdxyuqawywwccevwh">
+      <data key="dName">вверх</data>
+      <data key="dData">entry/
+Mover1.move_backward()
+Mover1.turn_left()
+Counter4.set(Counter1.value)
+Counter1.sub(2)
+
+</data>
+      <data key="dGeometry">
+        <rect x="1617.1169714355467" y="92.28241791963602" width="450" height="100"></rect>
+      </data>
+      <data key="dColor">#FFFFFF</data>
+      <graph id="sqivdxyuqawywwccevwh">
+        <node id="xnkwbvxzewguznuthctt">
+          <data key="dName">ехало</data>
+          <data key="dData">entry/
+Mover1.move_forward()
+Flower1.plant(1)
+UserSignal3.call()
+Counter1.sub(1)
+
+</data>
+          <data key="dGeometry">
+            <rect x="120.95" y="219.48999999999998" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="fyvkohzgqczyaqdfvnms">
+          <data key="dName">цикл</data>
+          <data key="dData">entry/
+UserSignal3.call()
+
+</data>
+          <data key="dGeometry">
+            <rect x="158.5300070571898" y="557.91" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="fcvdjcznpcaztvixtant">
+          <data key="dVertex">initial</data>
+          <data key="dGeometry">
+            <rect x="15" y="115" width="-1" height="-1"></rect>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="izlnmedqlugpcpqqaqgz">
+      <data key="dName">влево</data>
+      <data key="dData">entry/
+Counter5.set(Counter2.value)
+Counter2.sub(3)
+Mover1.turn_left()
+
+</data>
+      <data key="dGeometry">
+        <rect x="2400.3969784927367" y="232.5924179196362" width="450" height="100"></rect>
+      </data>
+      <data key="dColor">#FFFFFF</data>
+      <graph id="izlnmedqlugpcpqqaqgz">
+        <node id="msxjonxsiwwxgjglohzv">
+          <data key="dName">ехало</data>
+          <data key="dData">entry/
+Mover1.move_forward()
+Flower1.plant(1)
+UserSignal3.call()
+Counter2.sub(1)
+
+</data>
+          <data key="dGeometry">
+            <rect x="99.62999999999997" y="134.19000000000003" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="afcezfumqxnzzgedmizn">
+          <data key="dName">цикл</data>
+          <data key="dData">entry/
+UserSignal3.call()
+
+</data>
+          <data key="dGeometry">
+            <rect x="127.33000000000104" y="403.4099999999999" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="oqbuyfvdivcjtukbluym">
+          <data key="dVertex">initial</data>
+          <data key="dGeometry">
+            <rect x="15" y="115" width="-1" height="-1"></rect>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="qkblekxmekspvdiedjwj">
+      <data key="dName">вниз</data>
+      <data key="dData">entry/
+Mover1.turn_left()
+Counter4.sub(3)
+
+</data>
+      <data key="dGeometry">
+        <rect x="3261.7169714355455" y="135.90241791963513" width="450" height="100"></rect>
+      </data>
+      <data key="dColor">#FFFFFF</data>
+      <graph id="qkblekxmekspvdiedjwj">
+        <node id="lyeywsxyenkkpupakbkv">
+          <data key="dName">ехало</data>
+          <data key="dData">entry/
+Mover1.move_forward()
+Flower1.plant(1)
+UserSignal3.call()
+Counter4.sub(1)
+
+</data>
+          <data key="dGeometry">
+            <rect x="143.55999999999997" y="208.78000000000011" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="gdjalxwwsbhfivycqdkv">
+          <data key="dName">цикл</data>
+          <data key="dData">entry/
+UserSignal3.call()
+
+</data>
+          <data key="dGeometry">
+            <rect x="113.37000705718961" y="535.36" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="fnqvizyxdvzpqiboltdd">
+          <data key="dVertex">initial</data>
+          <data key="dGeometry">
+            <rect x="103.05999999999996" y="138.80000000000018" width="-1" height="-1"></rect>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="ekkodocesgbqoaixvtyb">
+      <data key="dName">центр гребанный чет</data>
+      <data key="dData">entry/
+Mover1.turn_left()
+Mover1.turn_left()
+Counter6.sub(2)
+
+</data>
+      <data key="dGeometry">
+        <rect x="4317.0769601821885" y="112.92621048569713" width="450" height="100"></rect>
+      </data>
+      <data key="dColor">#FFFFFF</data>
+      <graph id="ekkodocesgbqoaixvtyb">
+        <node id="kekdudglkzvzmyhgxqan">
+          <data key="dName">задача</data>
+          <data key="dData">entry/
+Mover1.move_forward()
+Counter6.sub(1)
+Counter3.add(1)
+UserSignal3.call()
+
+</data>
+          <data key="dGeometry">
+            <rect x="116.13" y="135" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="ybwgipebasxwjbtaxfvq">
+          <data key="dName">цикл</data>
+          <data key="dData">entry/
+UserSignal3.call()
+
+</data>
+          <data key="dGeometry">
+            <rect x="132.20999999999998" y="465.56" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="qhaquhjozpnvuihdiubl">
+          <data key="dVertex">initial</data>
+          <data key="dGeometry">
+            <rect x="15" y="115" width="-1" height="-1"></rect>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="voacpfxtyivuhopudnms">
+      <data key="dName">центр гребанный чет</data>
+      <data key="dData">entry/
+Mover1.turn_left()
+Mover1.turn_left()
+Counter6.sub(2)
+
+</data>
+      <data key="dGeometry">
+        <rect x="4175.256960182188" y="-586.4137895143028" width="450" height="100"></rect>
+      </data>
+      <data key="dColor">#FFFFFF</data>
+      <graph id="voacpfxtyivuhopudnms">
+        <node id="pzpzoyjayqjkajsjgamx">
+          <data key="dName">задача</data>
+          <data key="dData">entry/
+Mover1.move_forward()
+Counter6.sub(1)
+Counter3.add(1)
+UserSignal3.call()
+
+</data>
+          <data key="dGeometry">
+            <rect x="117.76" y="135" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="qsqcwunqbtcwwelkizgv">
+          <data key="dName">цикл</data>
+          <data key="dData">entry/
+UserSignal3.call()
+
+</data>
+          <data key="dGeometry">
+            <rect x="100.05000000000001" y="452.72000000000014" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="skhqacydovktxanetwyd">
+          <data key="dVertex">initial</data>
+          <data key="dGeometry">
+            <rect x="17.760000000000005" y="115" width="-1" height="-1"></rect>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="lwzueclpzcfvnykpopot">
+      <data key="dName">центр нах</data>
+      <data key="dData">entry/
+Counter7.sub(2)
+Mover1.turn_right()
+
+</data>
+      <data key="dGeometry">
+        <rect x="5213.226960182192" y="248.40621048569767" width="450" height="100"></rect>
+      </data>
+      <data key="dColor">#FFFFFF</data>
+      <graph id="lwzueclpzcfvnykpopot">
+        <node id="uxvfxutzagoyuzydjane">
+          <data key="dName">ехал</data>
+          <data key="dData">entry/
+Mover1.move_forward()
+Counter7.sub(1)
+Flower1.plant(1)
+UserSignal3.call()
+
+</data>
+          <data key="dGeometry">
+            <rect x="112.74" y="144.04" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="gexktlgoakvcjftfggxn">
+          <data key="dName">цикл</data>
+          <data key="dData">entry/
+UserSignal3.call()
+
+</data>
+          <data key="dGeometry">
+            <rect x="114.9100000000024" y="564.6999999999998" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="ejnezpjcfxljemhhhxod">
+          <data key="dVertex">initial</data>
+          <data key="dGeometry">
+            <rect x="15" y="115" width="-1" height="-1"></rect>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="ahvnnwklgguieddiaptm">
+      <data key="dVertex">initial</data>
+      <data key="dGeometry">
+        <rect x="39.199981689453125" y="2.200000762939453" width="-1" height="-1"></rect>
+      </data>
+    </node>
+    <node id="cMover1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Mover1
+
+type/ Mover
+
+name/ движение
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cFlower1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Flower1
+
+type/ Flower
+
+name/ цветы
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cUserSignal1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ UserSignal1
+
+type/ UserSignal
+
+label/ выс
+
+name/ для высоты
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cUserSignal2">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ UserSignal2
+
+type/ UserSignal
+
+label/ шир
+
+name/ для ширины
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cCounter1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Counter1
+
+type/ Counter
+
+name/ выс
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cCounter2">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Counter2
+
+type/ Counter
+
+name/ шир
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cCounter3">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Counter3
+
+type/ Counter
+
+name/ середина
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cCompass1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Compass1
+
+type/ Compass
+
+name/ компас
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cSensor1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Sensor1
+
+type/ Sensor
+
+name/ сенсор
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cUserSignal3">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ UserSignal3
+
+type/ UserSignal
+
+name/ цикл
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cCounter4">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Counter4
+
+type/ Counter
+
+name/ счетчик для сохр выс
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cUserSignal4">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ UserSignal4
+
+type/ UserSignal
+
+name/ просто
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cCounter5">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Counter5
+
+type/ Counter
+
+name/ сохр шир
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cCounter6">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Counter6
+
+type/ Counter
+
+name/ сер высота
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cCounter7">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Counter7
+
+type/ Counter
+
+name/ сер ширина
+
+label/ 123
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cCounter8">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Counter8
+
+type/ Counter
+
+name/ чет неяет
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <edge id="utnyiwmeidcynzjywjdf" source="ahvnnwklgguieddiaptm" target="vehjufhsktyvcdcdsoht"></edge>
+    <edge id="jtoswdkixjwvnevwtuns" source="qxmcqibxxqfndxdsjswl" target="pyxzcdvhuhogswlqshqv"></edge>
+    <edge id="tcbdyoybalhfejvddqxy" source="vehjufhsktyvcdcdsoht" target="ujnnoajaxzyyzyuwstzn">
+      <data key="dData">Sensor1.got_walls[Sensor1.wall_straight != 0]/
+Counter6.set(Counter1.value)
+Counter6.sub(2)
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="580.919981689451" y="-157.10999885559102"></point>
+      </data>
+    </edge>
+    <edge id="vyotzskpaakcjpuuijli" source="ckfncutfqfaovqogplsx" target="kqfxhytwasewaeskynvw"></edge>
+    <edge id="eainbzbficnazbepdcyw" source="kqfxhytwasewaeskynvw" target="mgpnqmoatbcoqgnybfjn">
+      <data key="dData">UserSignal2.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="1072.9799633789066" y="350.7400015258789"></point>
+      </data>
+    </edge>
+    <edge id="feuxnbbgtufhvnqfzetu" source="pyxzcdvhuhogswlqshqv" target="dyiiftilnkdlwqjqbcyg">
+      <data key="dData">UserSignal1.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="202.89347656249998" y="388.1362093412878"></point>
+      </data>
+    </edge>
+    <edge id="hnyydvckxumqjwkvjaba" source="dyiiftilnkdlwqjqbcyg" target="pyxzcdvhuhogswlqshqv">
+      <data key="dData">UserSignal1.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="478.49347656250023" y="379.65620934128776"></point>
+      </data>
+    </edge>
+    <edge id="nzgpsdoxahtccljifhkz" source="mgpnqmoatbcoqgnybfjn" target="kqfxhytwasewaeskynvw">
+      <data key="dData">UserSignal2.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="1296.8249633789064" y="339.8750015258788"></point>
+      </data>
+    </edge>
+    <edge id="zzalfgnwczmadmsmveqd" source="ujnnoajaxzyyzyuwstzn" target="sqivdxyuqawywwccevwh">
+      <data key="dData">Sensor1.got_walls[Sensor1.wall_straight != 0]/
+Counter7.set(Counter2.value)
+Counter7.sub(2)
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="1710.4484674072269" y="-29.703790277242643"></point>
+      </data>
+    </edge>
+    <edge id="xtkyijmpthyjycnxidck" source="fcvdjcznpcaztvixtant" target="xnkwbvxzewguznuthctt"></edge>
+    <edge id="ihcnhuowebwibdqapdgx" source="xnkwbvxzewguznuthctt" target="fyvkohzgqczyaqdfvnms">
+      <data key="dData">UserSignal3.isCalled[Counter1.value != 0]/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="1762.2119749641422" y="544.6474179196359"></point>
+      </data>
+    </edge>
+    <edge id="cdviinlckmyjibldacdt" source="fyvkohzgqczyaqdfvnms" target="xnkwbvxzewguznuthctt">
+      <data key="dData">UserSignal3.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="2068.6369749641417" y="536.9124179196358"></point>
+      </data>
+    </edge>
+    <edge id="sboduejezpovqvkzzgji" source="oqbuyfvdivcjtukbluym" target="msxjonxsiwwxgjglohzv"></edge>
+    <edge id="mvabhsedappivmaewsdo" source="msxjonxsiwwxgjglohzv" target="afcezfumqxnzzgedmizn">
+      <data key="dData">UserSignal3.isCalled[Counter2.value != 0]/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="2520.371978492737" y="560.1074179196364"></point>
+      </data>
+    </edge>
+    <edge id="vnvhogfmwdeoksztelgs" source="afcezfumqxnzzgedmizn" target="msxjonxsiwwxgjglohzv">
+      <data key="dData">UserSignal3.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="2840.4819784927377" y="556.5374179196363"></point>
+      </data>
+    </edge>
+    <edge id="dmyafynfcpfdldnibvip" source="fnqvizyxdvzpqiboltdd" target="lyeywsxyenkkpupakbkv"></edge>
+    <edge id="tmzeolngdihexqufxllf" source="msxjonxsiwwxgjglohzv" target="qkblekxmekspvdiedjwj">
+      <data key="dData">UserSignal3.isCalled[Counter2.value == 0]/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="3031.3569749641415" y="298.96741791963547"></point>
+      </data>
+    </edge>
+    <edge id="onnjoaobjdpgdlsieyog" source="lyeywsxyenkkpupakbkv" target="gdjalxwwsbhfivycqdkv">
+      <data key="dData">UserSignal3.isCalled[else]/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="3414.8919749641414" y="555.392417919636"></point>
+      </data>
+    </edge>
+    <edge id="yufhbumposiyjemasgis" source="gdjalxwwsbhfivycqdkv" target="lyeywsxyenkkpupakbkv">
+      <data key="dData">UserSignal3.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="3729.331974964139" y="577.4224179196351"></point>
+      </data>
+    </edge>
+    <edge id="cwsqvivqcjhjyamiimxz" source="xnkwbvxzewguznuthctt" target="izlnmedqlugpcpqqaqgz">
+      <data key="dData">UserSignal3.isCalled[Counter1.value == 0]/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="2251.301974964144" y="108.55741791963612"></point>
+      </data>
+    </edge>
+    <edge id="jbkeoishgciagfwfoqtl" source="lyeywsxyenkkpupakbkv" target="ekkodocesgbqoaixvtyb">
+      <data key="dData">UserSignal3.isCalled[Counter4.value == 0]/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="4041.411965808867" y="223.78431420266622"></point>
+      </data>
+    </edge>
+    <edge id="osaifbzghcvduxqsqanh" source="qhaquhjozpnvuihdiubl" target="kekdudglkzvzmyhgxqan"></edge>
+    <edge id="bpzsvaeccztupouasfyn" source="kekdudglkzvzmyhgxqan" target="ybwgipebasxwjbtaxfvq">
+      <data key="dData">UserSignal3.isCalled[Counter3.value &lt;= Counter6.value]/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="4408.821960182188" y="460.7762104856971"></point>
+      </data>
+    </edge>
+    <edge id="fqpljxhttcjozuaexncb" source="ybwgipebasxwjbtaxfvq" target="kekdudglkzvzmyhgxqan">
+      <data key="dData">UserSignal3.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="4778.551960182188" y="492.30621048569714"></point>
+      </data>
+    </edge>
+    <edge id="gbhuvogdehvstioglsgt" source="pzpzoyjayqjkajsjgamx" target="qsqcwunqbtcwwelkizgv">
+      <data key="dData">UserSignal3.isCalled[Counter3.value != Counter6.value]/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="4284.161960182188" y="-292.55378951430276"></point>
+      </data>
+    </edge>
+    <edge id="imgkkqhxvkyaufmvlnos" source="qsqcwunqbtcwwelkizgv" target="pzpzoyjayqjkajsjgamx">
+      <data key="dData">UserSignal3.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="4521.521960182191" y="-227.69378951430275"></point>
+      </data>
+    </edge>
+    <edge id="mtnptzwaopgxkgpapfph" source="skhqacydovktxanetwyd" target="pzpzoyjayqjkajsjgamx"></edge>
+    <edge id="lipznkwyovdvidkwagal" source="ejnezpjcfxljemhhhxod" target="uxvfxutzagoyuzydjane"></edge>
+    <edge id="ccivchkvzgfksvskntml" source="uxvfxutzagoyuzydjane" target="gexktlgoakvcjftfggxn">
+      <data key="dData">UserSignal3.isCalled[Counter7.value != 0]/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="5353.606960182195" y="689.7862104856971"></point>
+      </data>
+    </edge>
+    <edge id="dhchxyxmntiqmngaxodz" source="gexktlgoakvcjftfggxn" target="uxvfxutzagoyuzydjane">
+      <data key="dData">UserSignal3.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="5663.226960182194" y="666.0562104856971"></point>
+      </data>
+    </edge>
+    <edge id="zqhtdplkusbkumtxfcuz" source="kekdudglkzvzmyhgxqan" target="lwzueclpzcfvnykpopot">
+      <data key="dData">UserSignal3.isCalled[else]/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="4952.896960182192" y="501.77121048569734"></point>
+      </data>
+    </edge>
+  </graph>
+</graphml>

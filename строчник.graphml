@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <data key="gFormat">Cyberiada-GraphML-1.0</data>
+  <key attr.name="name" attr.type="string" for="node" id="dName"></key>
+  <key attr.name="data" attr.type="string" for="node" id="dData"></key>
+  <key attr.name="data" attr.type="string" for="edge" id="dData"></key>
+  <key attr.name="initial" attr.type="string" for="node" id="dInitial"></key>
+  <key for="edge" id="dGeometry"></key>
+  <key for="node" id="dGeometry"></key>
+  <key for="edge" id="dColor"></key>
+  <key for="node" id="dNote"></key>
+  <key for="node" id="dColor"></key>
+  <graph id="Machine1">
+    <data key="dStateMachine"></data>
+    <data key="dGeometry">
+      <rect x="0" y="0" width="450" height="100"></rect>
+    </data>
+    <node id="coreMeta">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_META</data>
+      <data key="dData">platform/ junior-reader
+
+standardVersion/ 1.0
+
+platformVersion/ 1.0
+
+lapkiVisual/ true
+
+</data>
+    </node>
+    <node id="mkzjcpewpskuvvewyyeq">
+      <data key="dName">ПРИНИМАЕМ ЦИФРУ</data>
+      <data key="dData">entry/
+Reader1.read()
+Counter1.add(0)
+
+</data>
+      <data key="dGeometry">
+        <rect x="-2050.835054931638" y="792.6450022888178" width="450" height="100"></rect>
+      </data>
+    </node>
+    <node id="cwznllojuffkjaqwqtfb">
+      <data key="dName">дефис</data>
+      <data key="dData">entry/
+Counter1.clear()
+Reader1.read()
+
+</data>
+      <data key="dGeometry">
+        <rect x="-1438.6350732421847" y="761.8450030517572" width="450" height="100"></rect>
+      </data>
+    </node>
+    <node id="kmogimnxzicalvshzfqu">
+      <data key="dName">цифры</data>
+      <data key="dData">entry/
+Counter1.add(Reader1.current_char)
+Reader1.read()
+
+</data>
+      <data key="dGeometry">
+        <rect x="-2167.6350732421847" y="1496.8450030517572" width="450" height="100"></rect>
+      </data>
+    </node>
+    <node id="jxifepsebifpcwgljwfd">
+      <data key="dName">сигнал</data>
+      <data key="dData">entry/
+Impulse1.impulseA()
+Counter1.clear()
+Reader1.read()
+
+</data>
+      <data key="dGeometry">
+        <rect x="-2989.6350732421847" y="1107.8450030517572" width="450" height="100"></rect>
+      </data>
+    </node>
+    <node id="jgdjjmldinbyeydocqis">
+      <data key="dVertex">initial</data>
+      <data key="dGeometry">
+        <point x="-1824.8350549316378" y="630.6450022888178"></point>
+      </data>
+    </node>
+    <node id="ejboihvoaqgfeygboeow">
+      <data key="dVertex">choice</data>
+      <data key="dGeometry">
+        <point x="-1904.1350732421847" y="1095.8450030517572"></point>
+      </data>
+    </node>
+    <node id="cReader1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Reader1
+
+type/ Reader
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cImpulse1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Impulse1
+
+type/ Impulse
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cCounter1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Counter1
+
+type/ Counter
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <edge id="isgoovqjhahqijywbmvu" source="jgdjjmldinbyeydocqis" target="mkzjcpewpskuvvewyyeq"></edge>
+    <edge id="fiqcwjswmpqslitbvsic" source="mkzjcpewpskuvvewyyeq" target="ejboihvoaqgfeygboeow">
+      <data key="dData">Reader1.char_accepted/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-1912.7350640869113" y="957.2450026702875"></point>
+      </data>
+    </edge>
+    <edge id="dnoibxdqiezngpxnpejt" source="ejboihvoaqgfeygboeow" target="cwznllojuffkjaqwqtfb">
+      <data key="dData">[Reader1.current_char == -]/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-1736.6350732421847" y="1001.3450030517572"></point>
+      </data>
+    </edge>
+    <edge id="fdlxuugozgaflunyvtni" source="cwznllojuffkjaqwqtfb" target="ejboihvoaqgfeygboeow">
+      <data key="dData">Reader1.char_accepted/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-1399.1350732421847" y="1130.8450030517572"></point>
+      </data>
+    </edge>
+    <edge id="gflfnulatpsabbpewcnc" source="ejboihvoaqgfeygboeow" target="kmogimnxzicalvshzfqu">
+      <data key="dData">[else]/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-2091.6350732421847" y="1207.3450030517572"></point>
+      </data>
+    </edge>
+    <edge id="vpqfxyssdoejgmjkkjha" source="kmogimnxzicalvshzfqu" target="ejboihvoaqgfeygboeow">
+      <data key="dData">Reader1.char_accepted/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-1910.1350732421847" y="1335.8450030517572"></point>
+      </data>
+    </edge>
+    <edge id="mnpcupjeplyujaiawhby" source="ejboihvoaqgfeygboeow" target="jxifepsebifpcwgljwfd">
+      <data key="dData">[Counter1.value &gt;= 33]/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-2205.6350732421847" y="1088.3450030517572"></point>
+      </data>
+    </edge>
+    <edge id="dkjsmvyusielxaiqimyg" source="jxifepsebifpcwgljwfd" target="ejboihvoaqgfeygboeow">
+      <data key="dData">Reader1.char_accepted/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-2353.1350732421847" y="1185.8450030517572"></point>
+      </data>
+    </edge>
+  </graph>
+</graphml>

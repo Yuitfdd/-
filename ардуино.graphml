@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <data key="gFormat">Cyberiada-GraphML-1.0</data>
+  <key attr.name="name" attr.type="string" for="node" id="dName"></key>
+  <key attr.name="data" attr.type="string" for="node" id="dData"></key>
+  <key attr.name="data" attr.type="string" for="edge" id="dData"></key>
+  <key attr.name="initial" attr.type="string" for="node" id="dInitial"></key>
+  <key for="edge" id="dGeometry"></key>
+  <key for="node" id="dGeometry"></key>
+  <key for="edge" id="dColor"></key>
+  <key for="node" id="dNote"></key>
+  <key for="node" id="dColor"></key>
+  <graph id="ArduinoUno1">
+    <data key="dStateMachine"></data>
+    <data key="dGeometry">
+      <rect x="0" y="0" width="450" height="100"></rect>
+    </data>
+    <node id="coreMeta">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_META</data>
+      <data key="dData">platform/ ArduinoUno
+
+standardVersion/ 1.0
+
+platformVersion/ 1.0
+
+lapkiVisual/ true
+
+</data>
+    </node>
+    <node id="mgpbtsddsdhzibdxsqyf">
+      <data key="dName">выбор</data>
+      <data key="dData"></data>
+      <data key="dGeometry">
+        <rect x="-721.35005493164" y="370.57000076293684" width="450" height="95"></rect>
+      </data>
+    </node>
+    <node id="dlbtvdhtomlppvbkqodv">
+      <data key="dName">меньше</data>
+      <data key="dData">entry/
+Counter1.add(10);
+LED1.on();
+PWM1.write(Counter1.value);
+Timer1.start(1);
+
+</data>
+      <data key="dGeometry">
+        <rect x="-1021.1500732421869" y="657.7700015258763" width="450" height="100"></rect>
+      </data>
+    </node>
+    <node id="ixycsabyubedwicfqkuq">
+      <data key="dName">больше</data>
+      <data key="dData">entry/
+Counter1.sub(10);
+LED1.on();
+PWM1.write(Counter1.value);
+Timer1.start(1);
+
+</data>
+      <data key="dGeometry">
+        <rect x="-396.15007324218686" y="694.7700015258763" width="450" height="100"></rect>
+      </data>
+    </node>
+    <node id="jtmgpifktkskameipgce">
+      <data key="dName">вкл светодиод</data>
+      <data key="dData">entry/
+LED1.on();
+Counter1.set(50);
+Timer1.start(1);
+PWM1.write(50);
+
+</data>
+      <data key="dGeometry">
+        <rect x="-733.1500732421869" y="160.2700015258763" width="450" height="95"></rect>
+      </data>
+    </node>
+    <node id="lxazzzjknxjpmaadhufb">
+      <data key="dVertex">initial</data>
+      <data key="dGeometry">
+        <point x="-833.1500732421869" y="140.2700015258763"></point>
+      </data>
+    </node>
+    <node id="cLED1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ LED1
+
+type/ LED
+
+pin/ 9
+
+name/ светодиод
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cPWM1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ PWM1
+
+type/ PWM
+
+pin/ 9
+
+name/ ШИМ
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cButton1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Button1
+
+type/ Button
+
+pin/ 3
+
+name/ кнопка+
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cButton2">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Button2
+
+type/ Button
+
+pin/ 2
+
+name/ Кнопка-
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cTimer1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Timer1
+
+type/ Timer
+
+name/ таймер
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cCounter1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Counter1
+
+type/ Counter
+
+name/ счетчик
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <edge id="vewoqumsqyjjoqbskjfj" source="lxazzzjknxjpmaadhufb" target="jtmgpifktkskameipgce"></edge>
+    <edge id="aeitsqdqxhfxmglzzgld" source="mgpbtsddsdhzibdxsqyf" target="ixycsabyubedwicfqkuq">
+      <data key="dData">Button2.clicked/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-309.2500640869134" y="543.6700011444066"></point>
+      </data>
+    </edge>
+    <edge id="agldovutnajepfdntaoe" source="mgpbtsddsdhzibdxsqyf" target="dlbtvdhtomlppvbkqodv">
+      <data key="dData">Button1.clicked/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-1087.2500640869134" y="448.67000114440657"></point>
+      </data>
+    </edge>
+    <edge id="wuagnzwawwfxcdcptaqw" source="dlbtvdhtomlppvbkqodv" target="mgpbtsddsdhzibdxsqyf">
+      <data key="dData">Timer1.timeout/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-911.7500640869134" y="503.67000114440657"></point>
+      </data>
+    </edge>
+    <edge id="aoaiwuawaqgngsbldtll" source="jtmgpifktkskameipgce" target="mgpbtsddsdhzibdxsqyf">
+      <data key="dData">Timer1.timeout/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-865.2500640869134" y="321.42000114440657"></point>
+      </data>
+    </edge>
+    <edge id="nsshbfvbompjaneijkqb" source="ixycsabyubedwicfqkuq" target="mgpbtsddsdhzibdxsqyf">
+      <data key="dData">Timer1.timeout/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-566.2500640869134" y="545.6700011444066"></point>
+      </data>
+    </edge>
+  </graph>
+</graphml>

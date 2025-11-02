@@ -1,0 +1,776 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <data key="gFormat">Cyberiada-GraphML-1.0</data>
+  <key attr.name="name" attr.type="string" for="node" id="dName"></key>
+  <key attr.name="data" attr.type="string" for="node" id="dData"></key>
+  <key attr.name="data" attr.type="string" for="edge" id="dData"></key>
+  <key attr.name="initial" attr.type="string" for="node" id="dInitial"></key>
+  <key for="edge" id="dGeometry"></key>
+  <key for="node" id="dGeometry"></key>
+  <key for="edge" id="dColor"></key>
+  <key for="node" id="dNote"></key>
+  <key for="node" id="dColor"></key>
+  <graph id="CyBear1">
+    <data key="dStateMachine"></data>
+    <data key="dGeometry">
+      <rect x="0" y="0" width="450" height="100"></rect>
+    </data>
+    <node id="coreMeta">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_META</data>
+      <data key="dData">platform/ blg-mb-1-a12
+
+standardVersion/ 1.0
+
+platformVersion/ 1.0
+
+lapkiVisual/ true
+
+</data>
+    </node>
+    <node id="ujkqqpwslpgibnonzbes">
+      <data key="dName">первое число</data>
+      <data key="dData">entry/
+Microphone1.setupEvent(3000);
+
+</data>
+      <data key="dGeometry">
+        <rect x="-1566.4200915527338" y="103.62000076293931" width="450" height="100"></rect>
+      </data>
+      <data key="dColor">#FFFFFF</data>
+      <graph id="ujkqqpwslpgibnonzbes">
+        <node id="iekmiqxltejfebpxltvq">
+          <data key="dName">хлопок</data>
+          <data key="dData">Microphone1.isLoudSound/
+Counter1.add(1);
+UserSignal1.call();
+UserSignal2.call();
+
+</data>
+          <data key="dGeometry">
+            <rect x="111.48" y="136" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="mixqwnezkglosppwjshg">
+          <data key="dName">цикл</data>
+          <data key="dData">entry/
+UserSignal1.call();
+
+</data>
+          <data key="dGeometry">
+            <rect x="115.91999999999899" y="368.4599999999999" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="sgubmkxanukbyflapwws">
+          <data key="dVertex">initial</data>
+          <data key="dGeometry">
+            <rect x="15" y="115" width="-1" height="-1"></rect>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="sqyzzhhpazncjeiptgux">
+      <data key="dName">отображение цифр</data>
+      <data key="dData">UserSignal2.isCalled[Counter1.value == 1]/
+Matrix1.setPattern({0, 0, 0, 0, 100, 0, 0, 0, 100, 100, 0, 0, 100, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 2]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 3]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 4]/
+Matrix1.setPattern({100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 5]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 6]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 7]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 8]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 9]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 0]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+entry/
+UserSignal2.call();
+
+</data>
+      <data key="dGeometry">
+        <rect x="-2166.8200915527364" y="344.3600007629396" width="450" height="100"></rect>
+      </data>
+    </node>
+    <node id="ezpmjzbcdutllweuggqb">
+      <data key="dName">ноль</data>
+      <data key="dData">entry/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+UserSignal1.call();
+
+</data>
+      <data key="dGeometry">
+        <rect x="-1642.2001098632823" y="-118.12999923706055" width="450" height="100"></rect>
+      </data>
+    </node>
+    <node id="cwuegbxdbzizwwoiubda">
+      <data key="dName">второе число</data>
+      <data key="dData">entry/
+Microphone1.setupEvent(3000);
+
+</data>
+      <data key="dGeometry">
+        <rect x="-812.2600915527343" y="104.72000076293929" width="450" height="100"></rect>
+      </data>
+      <data key="dColor">#FFFFFF</data>
+      <graph id="cwuegbxdbzizwwoiubda">
+        <node id="nufpdbnoaqybianidqoi">
+          <data key="dName">хлопок</data>
+          <data key="dData">Microphone1.isLoudSound/
+Counter2.add(1);
+UserSignal1.call();
+UserSignal2.call();
+
+</data>
+          <data key="dGeometry">
+            <rect x="115" y="135" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="dgtbmvisopvkeksmsufb">
+          <data key="dName">цикл</data>
+          <data key="dData">entry/
+UserSignal1.call();
+
+</data>
+          <data key="dGeometry">
+            <rect x="115.49999999999902" y="334.92" width="450" height="100"></rect>
+          </data>
+          <data key="dColor">#FFFFFF</data>
+        </node>
+        <node id="hhylmmbuuvygjibvymey">
+          <data key="dVertex">initial</data>
+          <data key="dGeometry">
+            <point x="15" y="115"></point>
+          </data>
+        </node>
+      </graph>
+    </node>
+    <node id="zodhtlcugjtivapbgfjo">
+      <data key="dName">отображение цифр</data>
+      <data key="dData">UserSignal2.isCalled[Counter2.value == 1]/
+Matrix1.setPattern({0, 0, 0, 0, 100, 0, 0, 0, 100, 100, 0, 0, 100, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter2.value == 2]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter2.value == 3]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter2.value == 4]/
+Matrix1.setPattern({100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter2.value == 5]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter2.value == 6]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter2.value == 7]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 8]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter2.value == 9]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter2.value == 0]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+entry/
+UserSignal2.call();
+
+</data>
+      <data key="dGeometry">
+        <rect x="21.80990844726358" y="60.48000076293968" width="450" height="100"></rect>
+      </data>
+    </node>
+    <node id="efgglyaejyvlpknlthpa">
+      <data key="dName">калькулятор</data>
+      <data key="dData">entry/
+CalcInt1.set(Counter1.value);
+CalcInt1.add(Counter2.value);
+CalcInt1.sub(1);
+Counter1.set(CalcInt1.value);
+UserSignal2.call();
+
+</data>
+      <data key="dGeometry">
+        <rect x="-935.5101098632831" y="751.6900007629392" width="450" height="100"></rect>
+      </data>
+    </node>
+    <node id="cbvkkigcffwuzdoqgvwt">
+      <data key="dName">отображение цифр</data>
+      <data key="dData">UserSignal2.isCalled[Counter1.value == 1]/
+Matrix1.setPattern({0, 0, 0, 0, 100, 0, 0, 0, 100, 100, 0, 0, 100, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 2]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 3]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 4]/
+Matrix1.setPattern({100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 5]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 6]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 7]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 8]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 9]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 0]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+entry/
+UserSignal2.call();
+
+UserSignal2.isCalled[CalcInt1.value &gt;= 10]/
+Matrix1.setPattern({100, 0, 0, 0, 100, 0, 100, 0, 100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 100, 0, 100, 0, 0, 0, 100, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0});
+
+</data>
+      <data key="dGeometry">
+        <rect x="-1096.8200915527364" y="1078.3600007629395" width="450" height="100"></rect>
+      </data>
+    </node>
+    <node id="hkmwpbztvmphdtnpxuch">
+      <data key="dName">калькулятор</data>
+      <data key="dData">entry/
+CalcInt1.set(Counter1.value);
+CalcInt1.sub(Counter2.value);
+CalcInt1.sub(1);
+Counter1.set(CalcInt1.value);
+UserSignal2.call();
+
+</data>
+      <data key="dGeometry">
+        <rect x="-453.5101098632831" y="765.6900007629392" width="450" height="100"></rect>
+      </data>
+    </node>
+    <node id="yxhbjmfdflgpmyycyhbe">
+      <data key="dName">отображение цифр</data>
+      <data key="dData">UserSignal2.isCalled[Counter1.value == 1]/
+Matrix1.setPattern({0, 0, 0, 0, 100, 0, 0, 0, 100, 100, 0, 0, 100, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 2]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 3]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 4]/
+Matrix1.setPattern({100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 5]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 6]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 7]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 8]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 9]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 100, 0, 0, 0, 0, 100, 100, 100, 100, 100, 100});
+Timer1.start(1);
+
+UserSignal2.isCalled[Counter1.value == 0]/
+Matrix1.setPattern({100, 100, 100, 100, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 0, 0, 0, 100, 100, 100, 100, 100, 100, 0, 0, 0, 0, 0});
+Timer1.start(1);
+
+entry/
+UserSignal2.call();
+
+UserSignal2.isCalled[CalcInt1.value &gt;= 10]/
+Matrix1.setPattern({100, 0, 0, 0, 100, 0, 100, 0, 100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 100, 0, 100, 0, 0, 0, 100, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0});
+
+</data>
+      <data key="dGeometry">
+        <rect x="-474.82009155273636" y="1068.3600007629395" width="450" height="100"></rect>
+      </data>
+    </node>
+    <node id="gekczqgfbtqlixdmgmle">
+      <data key="dVertex">initial</data>
+      <data key="dGeometry">
+        <point x="-1881.750109863283" y="-63.14999923706057"></point>
+      </data>
+    </node>
+    <node id="cButton1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Button1
+
+type/ Button
+
+pin/ 2
+
+name/ левая лапа
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cEyes1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Eyes1
+
+type/ Eyes
+
+pin/ 1
+
+name/ глаз правый
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cEyes2">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Eyes2
+
+type/ Eyes
+
+pin/ 2
+
+name/ глаз левый
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cMatrix1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Matrix1
+
+type/ Matrix
+
+name/ живот
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cButton2">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Button2
+
+type/ Button
+
+pin/ 1
+
+name/ правая лапа
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cMatrixMask1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ MatrixMask1
+
+type/ MatrixMask
+
+name/ матрица маска
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cMicrophone1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Microphone1
+
+type/ Microphone
+
+name/ уши
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cTimer1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Timer1
+
+type/ Timer
+
+name/ ТАймер
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cMatrixPicture1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ MatrixPicture1
+
+type/ MatrixPicture
+
+name/ кртинка
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cCounter1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Counter1
+
+type/ Counter
+
+name/ счетчик 1
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cPhotoDiode1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ PhotoDiode1
+
+type/ PhotoDiode
+
+name/ свет
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cAccel1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Accel1
+
+type/ Accel
+
+name/ акселмометор
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cCounter2">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Counter2
+
+type/ Counter
+
+name/ счетчик 2
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cUserSignal1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ UserSignal1
+
+type/ UserSignal
+
+name/ цикл
+
+label/ цкл
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cUserSignal2">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ UserSignal2
+
+type/ UserSignal
+
+name/ отображение
+
+label/ отб
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cCalcInt1">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ CalcInt1
+
+type/ CalcInt
+
+name/ калькулятор
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cCounter3">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Counter3
+
+type/ Counter
+
+name/ знак
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cButton3">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Button3
+
+type/ Button
+
+pin/ 6
+
+name/ =
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <node id="cButton4">
+      <data key="dNote">formal</data>
+      <data key="dName">CGML_COMPONENT</data>
+      <data key="dData">id/ Button4
+
+type/ Button
+
+pin/ 5
+
+name/ правый бо
+
+</data>
+      <data key="dLapkiSchemePosition">
+        <point x="30" y="30"></point>
+      </data>
+    </node>
+    <edge id="dvciasjdplvtcokkaqae" source="gekczqgfbtqlixdmgmle" target="ezpmjzbcdutllweuggqb"></edge>
+    <edge id="bnphzieljzumdnhicwyg" source="sgubmkxanukbyflapwws" target="iekmiqxltejfebpxltvq"></edge>
+    <edge id="cuwaqtgvxeokudjjeuto" source="iekmiqxltejfebpxltvq" target="mixqwnezkglosppwjshg">
+      <data key="dData">UserSignal1.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-1447.2400915527344" y="376.97000076293926"></point>
+      </data>
+    </edge>
+    <edge id="ozpqdgvoevxiiohacweu" source="mixqwnezkglosppwjshg" target="iekmiqxltejfebpxltvq">
+      <data key="dData">UserSignal1.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-1228.820091552734" y="371.7700007629392"></point>
+      </data>
+    </edge>
+    <edge id="nqauxtxshzgoytfjitdd" source="ujkqqpwslpgibnonzbes" target="sqyzzhhpazncjeiptgux">
+      <data key="dData">UserSignal2.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-1847.1200915527352" y="215.49000076293945"></point>
+      </data>
+    </edge>
+    <edge id="wsjawwfoceztqbondwgc" source="sqyzzhhpazncjeiptgux" target="ujkqqpwslpgibnonzbes">
+      <data key="dData">Timer1.timeout/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-1710.380091552735" y="532.4900007629394"></point>
+      </data>
+    </edge>
+    <edge id="xtycxidielemtkethwby" source="ezpmjzbcdutllweuggqb" target="ujkqqpwslpgibnonzbes">
+      <data key="dData">UserSignal1.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-1673.5851007080082" y="30.23500076293937"></point>
+      </data>
+    </edge>
+    <edge id="dktidahzyvkmqhqzsmma" source="hhylmmbuuvygjibvymey" target="nufpdbnoaqybianidqoi"></edge>
+    <edge id="qolgtxyxazctpxokpvpi" source="ujkqqpwslpgibnonzbes" target="cwuegbxdbzizwwoiubda">
+      <data key="dData">Button1.clicked/
+Counter3.set(1);
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-961.8400915527341" y="331.6700007629393"></point>
+      </data>
+    </edge>
+    <edge id="pudognzuaxtkvokniwem" source="nufpdbnoaqybianidqoi" target="dgtbmvisopvkeksmsufb">
+      <data key="dData">UserSignal1.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-697.0100915527348" y="339.6800007629393"></point>
+      </data>
+    </edge>
+    <edge id="pafinkvfuffbpvmufznc" source="dgtbmvisopvkeksmsufb" target="nufpdbnoaqybianidqoi">
+      <data key="dData">UserSignal1.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-370.7600915527348" y="360.9300007629393"></point>
+      </data>
+    </edge>
+    <edge id="pqpygnnqxdqmzwfabwni" source="cwuegbxdbzizwwoiubda" target="zodhtlcugjtivapbgfjo">
+      <data key="dData">UserSignal2.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-178.9750915527353" y="103.85000076293949"></point>
+      </data>
+    </edge>
+    <edge id="chcdfqdcfpkgsnhvufnh" source="zodhtlcugjtivapbgfjo" target="cwuegbxdbzizwwoiubda">
+      <data key="dData">Timer1.timeout/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-166.4750915527353" y="235.1000007629395"></point>
+      </data>
+    </edge>
+    <edge id="hwbfnsgepuqkjkzvwykq" source="ujkqqpwslpgibnonzbes" target="cwuegbxdbzizwwoiubda">
+      <data key="dData">Button2.clicked/
+Counter3.set(2);
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-979.3400915527341" y="104.17000076293931"></point>
+      </data>
+    </edge>
+    <edge id="khtfhhnqekhswmuycxpl" source="cwuegbxdbzizwwoiubda" target="efgglyaejyvlpknlthpa">
+      <data key="dData">Button3.clicked[Counter3.value == 1]/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-832.0101007080086" y="615.0800007629393"></point>
+      </data>
+    </edge>
+    <edge id="njxmzfhnalzqygkubofx" source="efgglyaejyvlpknlthpa" target="cbvkkigcffwuzdoqgvwt">
+      <data key="dData">UserSignal2.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-1016.1651007080097" y="915.0250007629394"></point>
+      </data>
+    </edge>
+    <edge id="byypcypxvswapoywvpwm" source="hkmwpbztvmphdtnpxuch" target="yxhbjmfdflgpmyycyhbe">
+      <data key="dData">UserSignal2.isCalled/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-452.16510070800973" y="956.0250007629394"></point>
+      </data>
+    </edge>
+    <edge id="oqqbfybjvxoqeoheucye" source="cwuegbxdbzizwwoiubda" target="hkmwpbztvmphdtnpxuch">
+      <data key="dData">Button2.clicked[Counter3.value == 2]/
+
+</data>
+      <data key="dLabelGeometry">
+        <point x="-374.8851007080086" y="615.2050007629393"></point>
+      </data>
+    </edge>
+  </graph>
+</graphml>
